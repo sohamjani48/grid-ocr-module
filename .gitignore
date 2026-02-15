@@ -1,0 +1,19 @@
+# Build files (don't upload compiled files)
+*.iml
+.gradle/
+.idea/
+local.properties
+build/
+*/build/
+.DS_Store
+
+# Generated files
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+*.class
+
+# Mac files
+.DS_Store
